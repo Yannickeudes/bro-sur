@@ -1,4 +1,4 @@
--- Bro sûr : étape 6. À coller dans Supabase > SQL Editor, puis « Run ».
+-- Elayi : étape 6. À coller dans Supabase > SQL Editor, puis « Run ».
 -- Permet aux membres de modifier leurs propres contenus et expose is_mine
 -- dans les vues publiques pour afficher le bouton « Modifier ».
 -- Idempotent : peut être relancé sans risque.

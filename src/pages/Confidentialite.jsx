@@ -7,7 +7,7 @@ export default function Confidentialite() {
       <div className="mt-10 space-y-8 leading-relaxed">
         <div>
           <h2 className="text-2xl">Qui sommes-nous</h2>
-          <p className="mt-2 text-muted">Bro sûr est une plateforme communautaire d’écoute et d’entraide pour les jeunes, éditée par Yannick-Eudes Cédric Koffi APETOH. Cette page explique quelles données nous collectons et comment elles sont utilisées.</p>
+          <p className="mt-2 text-muted">Elayi est une plateforme communautaire d’écoute et d’entraide pour les jeunes, éditée par Yannick-Eudes Cédric Koffi APETOH. Cette page explique quelles données nous collectons et comment elles sont utilisées.</p>
         </div>
 
         <div>

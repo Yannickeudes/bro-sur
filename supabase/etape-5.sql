@@ -1,4 +1,4 @@
--- Bro sûr : étape 5. À coller dans Supabase > SQL Editor, puis « Run ».
+-- Elayi : étape 5. À coller dans Supabase > SQL Editor, puis « Run ».
 -- Ce script rassemble tout ce que le frontend utilise déjà : fils de réponses,
 -- notifications, vues publiques corrigées et garde-fous anti-abus.
 -- Il est idempotent : vous pouvez le relancer sans risque.

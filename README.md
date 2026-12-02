@@ -1,8 +1,8 @@
-# Bro sûr
+# Elayi
 
 Un espace pour parler, écouter et avancer ensemble.
 
-Bro sûr est une plateforme communautaire d’écoute et d’entraide pour les jeunes. Chacun peut y partager une préoccupation, demander un conseil et répondre aux autres, sous pseudonyme ou de façon anonyme. Trois valeurs : l’écoute, l’entraide et la bienveillance.
+Elayi est une plateforme communautaire d’écoute et d’entraide pour les jeunes. Chacun peut y partager une préoccupation, demander un conseil et répondre aux autres, sous pseudonyme ou de façon anonyme. Trois valeurs : l’écoute, l’entraide et la bienveillance.
 
 Site en ligne : https://yannickeudes.github.io/bro-sur/
 

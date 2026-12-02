@@ -63,7 +63,7 @@ export default function Home() {
         <div className="wrap grid gap-10 md:grid-cols-2">
           <div>
             <h2 className="text-2xl md:text-3xl">La confiance n’est pas un slogan ici.</h2>
-            <p className="mt-3 leading-relaxed text-muted">Bro sûr est un espace entre jeunes. Les conseils partagés ne remplacent pas un accompagnement professionnel : si ta situation est lourde, parles-en aussi à une personne de confiance ou à un professionnel.</p>
+            <p className="mt-3 leading-relaxed text-muted">Elayi est un espace entre jeunes. Les conseils partagés ne remplacent pas un accompagnement professionnel : si ta situation est lourde, parles-en aussi à une personne de confiance ou à un professionnel.</p>
             <Link to="/inscription" className="btn btn-primary mt-6">Rejoindre la communauté</Link>
           </div>
           <ul className="space-y-5">

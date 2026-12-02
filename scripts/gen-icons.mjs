@@ -1,4 +1,4 @@
-// Génère les icônes PNG de Bro sûr (fond crème, anneau teal).
+// Génère les icônes PNG de Elayi (fond crème, anneau teal).
 // Usage : node scripts/gen-icons.mjs
 import { deflateSync } from 'node:zlib'
 import { writeFileSync, mkdirSync } from 'node:fs'

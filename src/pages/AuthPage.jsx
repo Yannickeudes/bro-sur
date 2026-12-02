@@ -46,7 +46,7 @@ export default function AuthPage({ mode }) {
 
   return (
     <section className="wrap max-w-md py-16">
-      <h1 className="text-3xl">{register ? 'Rejoindre Bro sûr' : 'Se connecter'}</h1>
+      <h1 className="text-3xl">{register ? 'Rejoindre Elayi' : 'Se connecter'}</h1>
       <p className="mt-2 text-muted">{register ? 'Ton e-mail reste privé : les autres membres ne voient que ton pseudonyme.' : 'Content de te revoir.'}</p>
       {!supabaseReady && <p className="mt-6 rounded-xl bg-sand p-4 text-sm">Supabase n’est pas encore configuré : renseigne le fichier <code>.env</code> (voir <code>.env.example</code>), puis relance le site.</p>}
       <form onSubmit={submit} className="mt-8 space-y-4">

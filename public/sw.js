@@ -1,4 +1,4 @@
-// Bro sûr — service worker minimal.
+// Elayi — service worker minimal.
 // Stratégie : réseau d'abord pour les pages (contenu frais), cache pour les
 // assets buildés (noms hashés = immuables). Les données Supabase ne sont
 // JAMAIS mises en cache : ce sont des discussions privées et sensibles.

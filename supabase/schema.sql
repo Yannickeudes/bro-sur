@@ -1,4 +1,4 @@
--- Bro sûr : schéma Supabase. À coller dans Supabase > SQL Editor, puis « Run ».
+-- Elayi : schéma Supabase. À coller dans Supabase > SQL Editor, puis « Run ».
 
 -- 1. Tables ---------------------------------------------------------------
 create table public.profiles (

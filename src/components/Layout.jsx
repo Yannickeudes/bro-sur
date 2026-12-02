@@ -44,7 +44,7 @@ export default function Layout() {
     <div className="flex min-h-screen flex-col">
       <header className="sticky top-0 z-20 border-b border-line bg-cream/95 backdrop-blur" style={{ paddingTop: 'env(safe-area-inset-top)' }}>
         <div className="wrap flex h-16 items-center justify-between">
-          <Link to="/" className="font-display text-2xl">bro sûr<span className="text-brand">.</span></Link>
+          <Link to="/" className="font-display text-2xl">elayi<span className="text-brand">.</span></Link>
           <nav className="hidden items-center gap-6 sm:flex">
             <NavLink to="/discussions" className={top}>Discussions</NavLink>
             <NavLink to="/regles" className={top}>Règles</NavLink>
@@ -70,7 +70,7 @@ export default function Layout() {
       <footer className="border-t border-line bg-sand/60">
         <div className="wrap grid gap-8 py-10 md:grid-cols-3">
           <div>
-            <p className="font-display text-xl">bro sûr<span className="text-brand">.</span></p>
+            <p className="font-display text-xl">elayi<span className="text-brand">.</span></p>
             <p className="mt-2 max-w-xs text-sm text-muted">Un espace pour parler, écouter et avancer ensemble. Ici, on se parle avec respect, on ne juge pas, et personne ne reste seul avec ses questions.</p>
           </div>
           <div className="text-sm">
@@ -87,7 +87,7 @@ export default function Layout() {
             <p className="mt-2"><Link className="text-brand underline" to="/confidentialite">Politique de confidentialité</Link></p>
           </div>
         </div>
-        <p className="wrap pb-6 text-xs text-muted">© 2026 Bro sûr. Écouter avant de répondre.</p>
+        <p className="wrap pb-6 text-xs text-muted">© 2026 Elayi. Écouter avant de répondre.</p>
       </footer>
 
       {canInstall && (
@@ -95,7 +95,7 @@ export default function Layout() {
           <div className="flex items-start gap-3">
             <Download size={22} className="mt-0.5 shrink-0 text-brand" aria-hidden="true" />
             <div className="min-w-0 flex-1">
-              <p className="text-sm font-semibold">Installer Bro sûr</p>
+              <p className="text-sm font-semibold">Installer Elayi</p>
               <p className="mt-1 text-xs text-muted">
                 {installEvt
                   ? 'Ajoute l’app à ton écran d’accueil : elle s’ouvre comme une vraie application.'
